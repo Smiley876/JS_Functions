@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 2 - Activity 2</title>
+  </head>
+  
+  <body>
+    <h1>JavaScript Lesson 2 - Activity 2</h1>
+    <p>A function can access variables defined inside the function</p>
+    <button onclick="myFunction">Click Me!</button>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    
+    <script>
+        let x = 10; // Global variable
+       function myFunction()
+        {
+           let a = 5; // Local variable
+           document.getElementById("demo").innerHTML = a*x; // Accessing global variable x
+        }
+        document.getElementById("demo1").innerHTML =a; //error: a is not defined
+        document.getElementById("demo1").innerHTML = x; // Accessing global variable x
+    </script>
+  </body>
+</html>

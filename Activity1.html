@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 2 - Activity 1</title>
+</head>
+
+<body>
+    <h1>Functions in JS</h1>
+    <button onclick="execute(5)">Execute JS Function</button> <!-- 5 = define x input  y=undefined=10 -->
+
+    <script>
+        function execute(x, y)
+        { 
+            if (y === undefined) { //if y in not defined when running function
+                y = 10; // Default value for y
+            }
+            document.write(x*y);
+        }
+    </script>
+</body>
+</html>

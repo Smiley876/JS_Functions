@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript: Multiplication Using Functions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h2>Multiplication Operations</h2>
+    <button onclick="mult(5)">Click me</button>
+    <p id="result"></p>
+
+    <script>
+        //multiplication function
+        function mult(a, b)
+        {
+            //what if one num is undefined?
+            if( a === undefined || b === undefined)
+             {
+                alert("undefined value detected");
+                b=5; //default value
+                a=4; //default value
+            }
+            var result = a * b;
+             //display result
+        document.getElementById("result").innerHTML = "Result: " + result;
+        }
+    </script>
+</body>
+</html>
